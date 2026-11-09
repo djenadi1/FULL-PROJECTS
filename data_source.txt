@@ -1,0 +1,17 @@
+Four sources, all downloaded automatically by the notebooks into data/:
+
+1. Reuter_50_50 (C50), UCI Machine Learning Repository
+   https://archive.ics.uci.edu/dataset/217/reuter+50+50
+   50 journalists, 100 news texts each.
+
+2. Project Gutenberg (public domain books), through the official mirror https://gutenberg.pglaf.org
+   200 randomly chosen authors with at least 3 single-author English books; 20 pages of 500 words per book.
+   Kept out for the final check: Jane Austen, the Brontes, Elizabeth Gaskell, Mary Shelley, Shakespeare, Marlowe, Ben Jonson.
+
+3. Blog Authorship Corpus (Schler et al., 2006), from Hugging Face: barilan/blog_authorship_corpus
+   19,320 bloggers; posts of at least 200 words, bloggers with at least 5 such posts.
+
+4. PAN 2024 Multi-Author Writing Style Analysis (CC BY 4.0), from Zenodo
+   https://zenodo.org/records/10677876
+   Reddit texts by 2 to 4 writers with a label for every writer change (easy, medium, hard).
+   Downloaded automatically by 01_model_train_eval.ipynb into data/.
