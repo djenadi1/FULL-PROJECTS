@@ -1,9 +1,10 @@
 """Shared by the notebooks and the app: masking, grammar tags, style numbers, the odd-one-out
-comparison and topic-free paragraphs."""
+comparison and the style transformer that reads paragraphs."""
 import re
 
 import numpy as np
 import torch
+import torch.nn as nn
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.preprocessing import normalize
 from torch.nn.utils.rnn import pad_sequence
@@ -138,3 +139,60 @@ def token_ids(token_lists, vocabulary):
             ids.append(vocabulary.get(token, 1))
         rows.append(torch.tensor(ids))
     return pad_sequence(rows, batch_first=True)
+
+
+class StyleTransformer(nn.Module):
+    """Reads the topic-free tokens of a paragraph and gives one vector that describes how it is
+    written. Every token can look at every other token, so habits like ", and" or a sentence
+    starting with "however ," are seen in context."""
+
+    def __init__(self, vocabulary_size, size=256, layers=4):
+        super().__init__()
+        self.tokens = nn.Embedding(vocabulary_size, size, padding_idx=0)
+        self.positions = nn.Embedding(MAX_TOKENS, size)
+        layer = nn.TransformerEncoderLayer(size, nhead=4, dim_feedforward=2 * size, dropout=0.1, batch_first=True)
+        self.encoder = nn.TransformerEncoder(layer, layers)
+        self.output = nn.Linear(size, size)
+
+    def forward(self, ids):
+        """ids: [paragraphs, tokens] -> one style vector per paragraph."""
+        real = ids != 0
+        positions = torch.arange(ids.shape[1], device=ids.device)
+        x = self.tokens(ids) + self.positions(positions)
+        x = self.encoder(x, src_key_padding_mask=~real)
+        # average over the real tokens (not the padding)
+        x = (x * real.unsqueeze(-1)).sum(dim=1) / real.sum(dim=1, keepdim=True)
+        return self.output(x)
+
+
+@torch.no_grad()
+def style_vectors(model, token_lists, vocabulary, device="cpu", batch_size=256):
+    """The style transformer's vector for every paragraph."""
+    model.eval()
+    vectors = []
+    for start in range(0, len(token_lists), batch_size):
+        ids = token_ids(token_lists[start:start + batch_size], vocabulary).to(device)
+        vectors.append(model(ids).cpu())
+    return torch.cat(vectors).numpy()
+
+
+def paragraph_features(transformer, phrasing, grammar, style):
+    """Comparisons for every paragraph of one text: the style transformer, phrasing, grammar and
+    style numbers, each compared with the text's other paragraphs, plus the same minus the text
+    average, plus whether the paragraph is the first or the last one (intro and conclusion are
+    naturally written a bit differently)."""
+    columns = np.column_stack([
+        odd_one_out(transformer),
+        odd_one_out(phrasing),
+        odd_one_out(grammar),
+        style_distance(style),
+    ])
+    relative = columns - columns.mean(axis=0)
+    first = np.zeros(len(columns))
+    first[0] = 1
+    last = np.zeros(len(columns))
+    last[-1] = 1
+    return np.column_stack([columns, relative, first, last])
+
+
+PARAGRAPH_FEATURE_NAMES = ["transformer", "phrasing", "grammar", "style numbers"]
