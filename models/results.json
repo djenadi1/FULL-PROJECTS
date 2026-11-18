@@ -1,0 +1,57 @@
+{
+ "hidden paragraph": {
+  "blogs": {
+   "auroc": 0.944,
+   "top": 0.822,
+   "strict": {
+    "clean flagged": 0.016,
+    "caught": 0.286
+   },
+   "medium": {
+    "clean flagged": 0.042,
+    "caught": 0.416
+   },
+   "sensitive": {
+    "clean flagged": 0.098,
+    "caught": 0.566
+   }
+  },
+  "books": {
+   "auroc": 0.917,
+   "top": 0.692,
+   "strict": {
+    "clean flagged": 0.036,
+    "caught": 0.218
+   },
+   "medium": {
+    "clean flagged": 0.068,
+    "caught": 0.31
+   },
+   "sensitive": {
+    "clean flagged": 0.126,
+    "caught": 0.422
+   }
+  },
+  "news": {
+   "auroc": 0.749,
+   "top": 0.4,
+   "strict": {
+    "clean flagged": 0.008,
+    "caught": 0.018
+   },
+   "medium": {
+    "clean flagged": 0.032,
+    "caught": 0.062
+   },
+   "sensitive": {
+    "clean flagged": 0.078,
+    "caught": 0.104
+   }
+  }
+ },
+ "PAN 2024": {
+  "easy": 0.731,
+  "medium": 0.79,
+  "hard": 0.619
+ }
+}
