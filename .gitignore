@@ -5,6 +5,7 @@
 !ASDE/models/refiner_v5.pt
 !SPEEDESTIM/CODE/speed_transformer.pt
 !SPEEDESTIM/CODE/models/yolo_colour.pt
+!SEMCHECK/models/style_transformer.pt
 *.cache
 PCBD/Data_app_test/*
 !PCBD/Data_app_test/README.md
@@ -16,3 +17,5 @@ SPEEDESTIM/data/
 SPEEDESTIM/speed_data/
 SPEEDESTIM/*.mp4
 SPEEDESTIM/CODE/runs/
+
+SEMCHECK/data/
