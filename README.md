@@ -9,6 +9,9 @@ the writer's style.
 A FLAG means "look at this paragraph more closely". It is not proof of anything: people write
 differently on a bad day, under time pressure or after an editor.
 
+> **Work in progress.** semcheck is still being improved. Next step: a pretrained language model
+> like the best teams at PAN 2024 used (see [Next steps](#next-steps)).
+
 ## Main result
 
 The model was trained on about 8,700 writers (blogs, books and news, see `data_source.txt`) and
@@ -102,6 +105,16 @@ tokens, random masking and PAN training.
   on purpose.
 * **Short paragraphs.** Below about 40 words there is too little to compare.
 * **News** is hard for it (AUROC 0.75): edited, uniform writing.
+
+## Next steps
+
+* **A pretrained language model.** The best teams at PAN 2024 fine-tuned large pretrained models
+  (RoBERTa, DeBERTa) on pairs of paragraphs. The plan is to fine-tune DeBERTa-v3 the same way, but
+  train it on pairs where the topic gives nothing away (same writer on different topics, different
+  writers on the same topic), so it learns style while still seeing real words: spellings like
+  "toward" against "towards", favourite phrases and word choice, which the current model hides.
+* **Habit checks.** Simple counts that flag a paragraph breaking the text's own habits: comma
+  before "and" in lists, British against American spelling, contractions.
 
 ## Files
 
