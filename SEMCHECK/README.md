@@ -6,6 +6,8 @@ consistent. It looks only at *how* a paragraph is written (grammar words, punctu
 building), never at *what* it is about, and gives a FLAG when one paragraph clearly doesn't match
 the writer's style.
 
+**Live app:** [semcheck-djenadi.streamlit.app](https://semcheck-djenadi.streamlit.app/) (paste a text with at least 4 paragraphs)
+
 A FLAG means "look at this paragraph more closely". It is not proof of anything: people write
 differently on a bad day, under time pressure or after an editor.
 
