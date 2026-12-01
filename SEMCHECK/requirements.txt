@@ -1,12 +1,16 @@
-scikit-learn
+# Requirements for the semcheck app (Streamlit Cloud)
+# the notebooks need more (GPU torch, pytorch-metric-learning ...): see requirements-train.txt
+
+# cpu version of torch, the cuda one is way too big for Streamlit Cloud
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit>=1.50.0
+torch>=2.0.0
+numpy
 pandas
 scipy
 joblib
-matplotlib
-requests
-huggingface_hub
-spacy
-pytorch-metric-learning
-torch
-streamlit
+# same version the style spaces and the paragraph scorer were saved with
+scikit-learn==1.9.0
+spacy>=3.8,<3.9
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

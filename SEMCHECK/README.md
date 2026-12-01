@@ -125,9 +125,11 @@ tokens, random masking and PAN training.
 | `textstyle.py` | masking, grammar tags, style numbers, the odd-one-out comparison and the style transformer, used by the notebooks and the app |
 | `app.py` | Streamlit app: paste a text, choose the kind of writing, get a check-first ranking and FLAG / NO FLAG |
 | `models/` | the style spaces, kept words, style transformer, vocabulary and paragraph scorer used by the app |
+| `requirements.txt` | packages for the app (CPU torch, for Streamlit Cloud) |
+| `requirements-train.txt` | packages for the notebooks |
 
-Run the notebooks in order on a machine with a GPU (`pip install -r requirements.txt`), then start
-the app with `streamlit run app.py`.
+Run the notebooks in order on a machine with a GPU (`pip install -r requirements-train.txt`), then start
+the app with `streamlit run app.py` (the app alone only needs `pip install -r requirements.txt`).
 
 ## Credits
 
