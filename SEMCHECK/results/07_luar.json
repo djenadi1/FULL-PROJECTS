@@ -1,0 +1,31 @@
+{
+ "PAN 2024": {
+  "easy": {
+   "F1": 78.3,
+   "AUROC": 91.6
+  },
+  "medium": {
+   "F1": 67.2,
+   "AUROC": 70.5
+  },
+  "hard": {
+   "F1": 59.9,
+   "AUROC": 65.0
+  }
+ },
+ "same topic": {
+  "blogs": {
+   "auroc": 85.9,
+   "top": 72.4
+  },
+  "books": {
+   "auroc": 78.1,
+   "top": 50.8
+  },
+  "news": {
+   "auroc": 69.2,
+   "top": 32.4
+  }
+ },
+ "max_length": 512
+}

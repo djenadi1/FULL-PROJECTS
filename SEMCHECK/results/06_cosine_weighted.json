@@ -1,0 +1,10 @@
+{
+ "medium": {
+  "specialist (2b)": 84.7,
+  "cosine-weighted specialist": 84.4
+ },
+ "hard": {
+  "specialist (2b)": 74.5,
+  "cosine-weighted specialist": 74.9
+ }
+}

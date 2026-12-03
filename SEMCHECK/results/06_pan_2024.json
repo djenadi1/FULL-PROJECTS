@@ -1,0 +1,62 @@
+{
+ "DeBERTa-small (notebook 02)": {
+  "easy": 0.824,
+  "medium": 0.831,
+  "hard": 0.721,
+  "average": 0.792
+ },
+ "DeBERTa-base (notebook 03)": {
+  "easy": 0.798,
+  "medium": 0.829,
+  "hard": 0.722,
+  "average": 0.783
+ },
+ "DeBERTa-base + PAN": {
+  "easy": 0.853,
+  "medium": 0.843,
+  "hard": 0.731,
+  "average": 0.809
+ },
+ "DeBERTa-large + PAN": {
+  "easy": 0.854,
+  "medium": 0.846,
+  "hard": 0.716,
+  "average": 0.805
+ },
+ "base + PAN, one specialist per level": {
+  "easy": 0.853,
+  "medium": 0.847,
+  "hard": 0.745,
+  "average": 0.815
+ },
+ "base + large together": {
+  "easy": 0.882,
+  "medium": 0.846,
+  "hard": 0.738,
+  "average": 0.822
+ },
+ "base + large together + topic rule": {
+  "easy": 0.892,
+  "medium": 0.847,
+  "hard": 0.738,
+  "average": 0.826
+ },
+ "DeBERTa-base + PAN + whole text": {
+  "easy": 0.87,
+  "medium": 0.843,
+  "hard": 0.732,
+  "average": 0.815
+ },
+ "fosu-stu (1st at PAN 2024, test set)": {
+  "easy": 0.987,
+  "medium": 0.887,
+  "hard": 0.834,
+  "average": 0.903
+ },
+ "nycu-nlp (PAN 2024, test set)": {
+  "easy": 0.964,
+  "medium": 0.857,
+  "hard": 0.863,
+  "average": 0.895
+ }
+}

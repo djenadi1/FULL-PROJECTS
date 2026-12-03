@@ -8,3 +8,13 @@ models/deberta_*/*
 !models/deberta_*/paragraph_scorer.joblib
 # run logs
 logs/
+# LUAR (downloaded from Hugging Face for the comparison, too big for GitHub)
+models/luar_mud/
+
+# the website, its Hugging Face Space and the demo video stay off GitHub: the repo is the Streamlit app
+# (web/ also holds the GPU switch key and the tunnel program)
+web/
+space/
+video/
+# the education essay tests (a pasted essay, not mine to publish)
+personal_tests/*education*

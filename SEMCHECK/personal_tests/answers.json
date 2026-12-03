@@ -1,0 +1,20 @@
+{
+ "1_other_person.txt": {
+  "planted": 5,
+  "change": "another writer",
+  "about": "One paragraph by another person",
+  "what": "paragraph 5 is written by another person"
+ },
+ "2_no_oxford_comma.txt": {
+  "planted": 6,
+  "change": "habit change",
+  "about": "One paragraph with a small habit change",
+  "what": "paragraph 6 drops the Oxford comma, the rest of the essay uses it"
+ },
+ "3_reworded.txt": {
+  "planted": 2,
+  "change": "reworded",
+  "about": "One paragraph reworded by the same writer",
+  "what": "paragraph 2 is the writer's own paragraph, reworded"
+ }
+}

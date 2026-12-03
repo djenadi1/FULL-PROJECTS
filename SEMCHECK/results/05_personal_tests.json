@@ -1,0 +1,23 @@
+{
+ "1_other_person.txt": {
+  "change": "another writer",
+  "paragraphs": 5,
+  "main model": 2,
+  "DeBERTa alone": 1,
+  "together": 1
+ },
+ "2_no_oxford_comma.txt": {
+  "change": "habit change",
+  "paragraphs": 8,
+  "main model": 4,
+  "DeBERTa alone": 1,
+  "together": 2
+ },
+ "3_reworded.txt": {
+  "change": "reworded",
+  "paragraphs": 7,
+  "main model": 7,
+  "DeBERTa alone": 6,
+  "together": 5
+ }
+}

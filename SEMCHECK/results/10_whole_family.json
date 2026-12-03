@@ -1,0 +1,4178 @@
+[
+ {
+  "host": "William Dean Howells",
+  "other": "Edith Wyatt",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.479,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.196,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.383,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 1,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.183,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.033,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.052,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.178,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.098,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.121,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Edith Wyatt",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.225,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.11,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.184,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Henry Van Dyke",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.55,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.381,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.279,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.486,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.156,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Henry Van Dyke",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.449,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.156,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.138,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 4,
+  "lite": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.513,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.097,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.216,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.486,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.156,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 6,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.37,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.142,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.285,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 7,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.717,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.618,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.706,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "William Dean Howells",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.486,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.156,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Elizabeth Jordan",
+  "planted": 4,
+  "lite": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.737,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.124,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.719,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "William Dean Howells",
+  "planted": 1,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.086,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.032,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.74,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.137,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Henry James",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.261,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.62,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.481,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 4,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.288,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.162,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.13,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.349,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.101,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.077,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Henry Van Dyke",
+  "planted": 4,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.152,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.029,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Edith Wyatt",
+  "planted": 7,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.329,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.21,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.076,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.162,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Alice Brown",
+  "planted": 2,
+  "lite": {
+   "top": 2,
+   "label": "confident",
+   "top_score": 0.845,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "suspected",
+   "top_score": 0.494,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "suspected",
+   "top_score": 0.485,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": "Alice Brown",
+  "planted": 5,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.155,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.089,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.041,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary E. Wilkins Freeman",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.079,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.045,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.017,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Henry James",
+  "planted": 6,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.341,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.682,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.134,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Henry Van Dyke",
+  "planted": 5,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.315,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.298,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.089,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.201,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.078,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Mary Stewart Cutting",
+  "planted": 3,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.169,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.04,
+   "planted_label": "original",
+   "planted_rank": 8,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.054,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Henry James",
+  "planted": 3,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.143,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.038,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.03,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.299,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.016,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.14,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Alice Brown",
+  "planted": 3,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.286,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.014,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.03,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Elizabeth Stuart Phelps",
+  "planted": 1,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.187,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.074,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.059,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.204,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.043,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.051,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "John Kendrick Bangs",
+  "planted": 7,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.309,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.054,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.721,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.264,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.422,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Heaton Vorse",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.271,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.022,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.032,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Elizabeth Jordan",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.353,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.344,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.249,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "John Kendrick Bangs",
+  "planted": 8,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.319,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.095,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.197,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.243,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.027,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.038,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 1,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.168,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.276,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.036,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Henry Van Dyke",
+  "planted": 2,
+  "lite": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.516,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.213,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.344,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.091,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.023,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.021,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Elizabeth Stuart Phelps",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "confident",
+   "top_score": 0.921,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.051,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "confident",
+   "top_score": 0.971,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Edith Wyatt",
+  "planted": 8,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.241,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.06,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.095,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.126,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.092,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "William Dean Howells",
+  "planted": 3,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.177,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.706,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.054,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": "Henry James",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.235,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.091,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.157,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Stewart Cutting",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.231,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.054,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.063,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "John Kendrick Bangs",
+  "planted": 4,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.217,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.051,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.35,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Henry James",
+  "planted": 1,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.127,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.209,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "suspected",
+   "top_score": 0.399,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.432,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.111,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Mary Stewart Cutting",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.362,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.03,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.06,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "William Dean Howells",
+  "planted": 4,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.328,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.109,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.083,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.299,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.022,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.043,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Henry James",
+  "planted": 4,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.288,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.092,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.33,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 1,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.159,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.047,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.029,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.357,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.04,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.045,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 6,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.411,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.027,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.059,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": "Mary Heaton Vorse",
+  "planted": 1,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.365,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.045,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.081,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Jordan",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.299,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.022,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.043,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Henry Van Dyke",
+  "planted": 6,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.138,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.072,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.19,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "William Dean Howells",
+  "planted": 1,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.064,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.047,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.37,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.282,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.172,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.111,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Alice Brown",
+  "planted": 8,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.109,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.059,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.062,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Henry James",
+  "planted": 8,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.294,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.079,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.515,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.091,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.073,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Alice Brown",
+  "planted": 2,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.23,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.055,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.151,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Mary Heaton Vorse",
+  "planted": 8,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.177,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.157,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.399,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.31,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.188,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.089,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Henry Van Dyke",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.137,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.036,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.049,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": "Edith Wyatt",
+  "planted": 4,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.09,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.022,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.085,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  }
+ },
+ {
+  "host": "John Kendrick Bangs",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.091,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.073,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "William Dean Howells",
+  "planted": 7,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.557,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.934,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "confident",
+   "top_score": 0.879,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "Elizabeth Stuart Phelps",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.662,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.432,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "confident",
+   "top_score": 0.977,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.428,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.199,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.151,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "Mary Stewart Cutting",
+  "planted": 1,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.043,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.023,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.014,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "confident",
+   "top_score": 0.94,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.704,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.72,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.428,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.199,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.151,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "William Dean Howells",
+  "planted": 4,
+  "lite": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.78,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.909,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.535,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "William Dean Howells",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "confident",
+   "top_score": 0.954,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "confident",
+   "top_score": 0.952,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "confident",
+   "top_score": 0.948,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.382,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.248,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.433,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "Alice Brown",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "confident",
+   "top_score": 0.956,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.708,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "confident",
+   "top_score": 0.98,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.569,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.198,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.393,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry James",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.245,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.075,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.2,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "Alice Brown",
+  "planted": 2,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.241,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.069,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.077,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 7,
+  "lite": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.632,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.067,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.194,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.139,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.075,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "Alice Brown",
+  "planted": 5,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.064,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.438,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.284,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "William Dean Howells",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.206,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.522,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.704,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.114,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 1,
+   "label": "suspected",
+   "top_score": 0.577,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.084,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "Elizabeth Jordan",
+  "planted": 4,
+  "lite": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.657,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.052,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.053,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "Henry James",
+  "planted": 6,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.094,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.054,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.136,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.111,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.041,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "William Dean Howells",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.186,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.237,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.038,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": "William Dean Howells",
+  "planted": 7,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.079,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.464,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.068,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  }
+ },
+ {
+  "host": "Elizabeth Stuart Phelps",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.559,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.06,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.205,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "Elizabeth Jordan",
+  "planted": 1,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.138,
+   "planted_label": "original",
+   "planted_rank": 5,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.061,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.234,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "William Dean Howells",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.538,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.334,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.218,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.067,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.1,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "Alice Brown",
+  "planted": 7,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.265,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.859,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.715,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.713,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.895,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.276,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.174,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.061,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.043,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "Elizabeth Stuart Phelps",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.098,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.251,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.257,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "Elizabeth Stuart Phelps",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.152,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.498,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.067,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.1,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "William Dean Howells",
+  "planted": 7,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.164,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.082,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.201,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": "John Kendrick Bangs",
+  "planted": 4,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.203,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.12,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.106,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Edith Wyatt",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.218,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.738,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 4,
+   "label": "suspected",
+   "top_score": 0.467,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "John Kendrick Bangs",
+  "planted": 4,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.096,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.068,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.28,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Edith Wyatt",
+  "planted": 1,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.204,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.012,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.314,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.152,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.354,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "John Kendrick Bangs",
+  "planted": 7,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.072,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.029,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.105,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 5,
+  "lite": {
+   "top": 5,
+   "label": "confident",
+   "top_score": 0.801,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.405,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "suspected",
+   "top_score": 0.493,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.048,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.017,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.017,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Henry Van Dyke",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.175,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.078,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.114,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Mary Heaton Vorse",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.595,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.059,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.135,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.034,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.04,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.014,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Mary Stewart Cutting",
+  "planted": 6,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.19,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.037,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.068,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": "Henry James",
+  "planted": 8,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.236,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.368,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.815,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Mary Raymond Shipman Andrews",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.036,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.007,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 8,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.178,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.041,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.144,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Mary E. Wilkins Freeman",
+  "planted": 1,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.148,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.025,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.018,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.224,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.055,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.053,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 2,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.412,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.108,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.116,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Mary Raymond Shipman Andrews",
+  "planted": 8,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.154,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.048,
+   "planted_label": "original",
+   "planted_rank": 8,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.024,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.082,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.055,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.019,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Henry James",
+  "planted": 6,
+  "lite": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.771,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.542,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 6,
+   "label": "confident",
+   "top_score": 0.843,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "John Kendrick Bangs",
+  "planted": 7,
+  "lite": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.679,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.832,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "confident",
+   "top_score": 0.898,
+   "planted_label": "confident",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.137,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.042,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.021,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "John Kendrick Bangs",
+  "planted": 8,
+  "lite": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.628,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.061,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.193,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": "Elizabeth Jordan",
+  "planted": 1,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.086,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  },
+  "plus": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.057,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.02,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Alice Brown",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.154,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.036,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.029,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Alice Brown",
+  "planted": 5,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.077,
+   "planted_label": "original",
+   "planted_rank": 8,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.055,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.155,
+   "planted_label": "original",
+   "planted_rank": 6,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Mary Stewart Cutting",
+  "planted": 7,
+  "lite": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.226,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.502,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.168,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 1,
+   "label": "suspected",
+   "top_score": 0.5,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.201,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.062,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Henry James",
+  "planted": 2,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.368,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 2,
+   "label": "suspected",
+   "top_score": 0.661,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 2,
+   "label": "suspected",
+   "top_score": 0.761,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Alice Brown",
+  "planted": 5,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.138,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.085,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.059,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.074,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.021,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.029,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "William Dean Howells",
+  "planted": 5,
+  "lite": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.306,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "plus": {
+   "top": 8,
+   "label": "suspected",
+   "top_score": 0.395,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 4,
+   "label": "original",
+   "top_score": 0.114,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Edith Wyatt",
+  "planted": 3,
+  "lite": {
+   "top": 3,
+   "label": "original",
+   "top_score": 0.36,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.064,
+   "planted_label": "original",
+   "planted_rank": 3,
+   "n": 8
+  },
+  "pro": {
+   "top": 3,
+   "label": "suspected",
+   "top_score": 0.613,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 2,
+   "label": "original",
+   "top_score": 0.063,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.014,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.095,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Alice Brown",
+  "planted": 1,
+  "lite": {
+   "top": 1,
+   "label": "original",
+   "top_score": 0.137,
+   "planted_label": "original",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "plus": {
+   "top": 7,
+   "label": "suspected",
+   "top_score": 0.482,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  },
+  "pro": {
+   "top": 7,
+   "label": "original",
+   "top_score": 0.108,
+   "planted_label": "original",
+   "planted_rank": 2,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": "Mary Heaton Vorse",
+  "planted": 1,
+  "lite": {
+   "top": 8,
+   "label": "original",
+   "top_score": 0.075,
+   "planted_label": "original",
+   "planted_rank": 7,
+   "n": 8
+  },
+  "plus": {
+   "top": 1,
+   "label": "suspected",
+   "top_score": 0.443,
+   "planted_label": "suspected",
+   "planted_rank": 1,
+   "n": 8
+  },
+  "pro": {
+   "top": 5,
+   "label": "original",
+   "top_score": 0.153,
+   "planted_label": "original",
+   "planted_rank": 4,
+   "n": 8
+  }
+ },
+ {
+  "host": "Henry Van Dyke",
+  "other": null,
+  "planted": null,
+  "lite": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.066,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "plus": {
+   "top": 6,
+   "label": "suspected",
+   "top_score": 0.517,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  },
+  "pro": {
+   "top": 6,
+   "label": "original",
+   "top_score": 0.155,
+   "planted_label": null,
+   "planted_rank": null,
+   "n": 7
+  }
+ }
+]

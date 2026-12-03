@@ -240,3 +240,108 @@ def deberta_odd_one_out(model, tokenizer, paragraphs, device="cpu"):
 def add_deberta(features, change):
     """The paragraph features plus DeBERTa's odd-one-out chance, and the same minus the text average."""
     return np.column_stack([features, change, change - change.mean()])
+
+
+# ---------------------------------------------------------------- DeBERTa training (notebooks 03 and 06)
+
+def check_vram(stop_flag):
+    """Stop everything when the GPU memory is full. On Windows the driver then quietly moves memory
+    to the normal RAM ("spilling"), which makes training 10-50x slower without any error. Writes the
+    file stop_flag so you can see it in the morning."""
+    used = torch.cuda.device_memory_used()          # the whole GPU, like nvidia-smi (mem_get_info is wrong on Windows)
+    total = torch.cuda.get_device_properties(0).total_memory
+    if used > total - 200 * 2**20:
+        stop_flag.write_text(f"VRAM full: {used / 2**30:.1f} of {total / 2**30:.1f} GB used. Use a smaller batch size.")
+        raise MemoryError(f"VRAM is spilling ({used / 2**30:.1f} GB used): stopped, see {stop_flag}")
+
+
+def weighted_cross_entropy(logits, labels, pair_weights=None):
+    """Cross-entropy; with pair_weights, every pair counts as much as its weight."""
+    import torch.nn.functional as F
+    if pair_weights is None:
+        return F.cross_entropy(logits, labels)
+    each = F.cross_entropy(logits, labels, reduction="none")
+    return (each * pair_weights).sum() / pair_weights.sum()
+
+
+def rdrop_loss(logits, labels, weight=1.0, pair_weights=None):
+    """R-Drop: the batch was read twice (dropout differs each time). Normal loss for both readings,
+    plus how much the two answers disagree (KL divergence)."""
+    import torch.nn.functional as F
+    first, second = logits.float().chunk(2)
+    loss = (weighted_cross_entropy(first, labels, pair_weights) + weighted_cross_entropy(second, labels, pair_weights)) / 2
+    p = F.log_softmax(first, dim=1)
+    q = F.log_softmax(second, dim=1)
+    disagree = (F.kl_div(p, q, log_target=True, reduction="batchmean") + F.kl_div(q, p, log_target=True, reduction="batchmean")) / 2
+    return loss + weight * disagree
+
+
+def train_deberta(model, tokenizer, pairs, epochs, learning_rate, batch_size, check, save_to, stop_flag,
+                  device="cuda", rdrop=1.0, print_every=500, seed=0):
+    """Fine-tune DeBERTa on pairs (first, second, label) or (first, second, label, weight): a pair with
+    weight 2 counts twice as much in the loss. R-Drop and both pair orders. After every
+    epoch check() is called (one number, higher is better) and the best epoch is saved in save_to
+    (None: save nothing). Returns the check result of every epoch."""
+    import time
+    from transformers import get_linear_schedule_with_warmup
+
+    if stop_flag.exists():
+        raise MemoryError(f"{stop_flag} exists: VRAM spilled in an earlier run, delete the file to train again")
+    rng = np.random.default_rng(seed)
+    steps = epochs * (len(pairs) // batch_size)
+    trainable = [p for p in model.parameters() if p.requires_grad]
+    optimizer = torch.optim.AdamW(trainable, lr=learning_rate, weight_decay=0.01)
+    scheduler = get_linear_schedule_with_warmup(optimizer, steps // 20, steps)     # warm up for the first 5%
+    best = -1
+    history = []
+    for epoch in range(1, epochs + 1):
+        model.train()
+        order = rng.permutation(len(pairs))
+        started = time.time()
+        for step, start in enumerate(range(0, len(order) - batch_size + 1, batch_size)):
+            first, second, labels, weights = [], [], [], []
+            for i in order[start:start + batch_size]:
+                a, b, label = pairs[i][:3]
+                if rng.random() < 0.5:          # both orders
+                    a, b = b, a
+                first.append(a)
+                second.append(b)
+                labels.append(label)
+                weights.append(pairs[i][3] if len(pairs[i]) > 3 else 1.0)
+            inputs = tokenizer(first, second, truncation=True, max_length=DEBERTA_MAX_TOKENS,
+                               padding=True, return_tensors="pt").to(device)
+            if rdrop > 0:
+                inputs = {name: torch.cat([values, values]) for name, values in inputs.items()}    # read it twice
+            labels = torch.tensor(labels, device=device)
+            pair_weights = torch.tensor(weights, device=device, dtype=torch.float32)
+            with torch.autocast(device_type=device, dtype=torch.bfloat16):     # faster, half the memory
+                logits = model(**inputs).logits
+            if rdrop > 0:
+                loss = rdrop_loss(logits, labels, rdrop, pair_weights)
+            else:
+                loss = weighted_cross_entropy(logits.float(), labels, pair_weights)
+            if not torch.isfinite(loss):
+                raise ValueError("loss is NaN: stop and check the learning rate")
+            optimizer.zero_grad()
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+            optimizer.step()
+            scheduler.step()
+            if step % 20 == 0 and device == "cuda":
+                check_vram(stop_flag)
+            if step % print_every == 0:
+                print(f"epoch {epoch}, step {step}/{len(order) // batch_size}: loss {loss.item():.3f}, "
+                      f"{(time.time() - started) / 60:.1f} min", flush=True)
+
+        score = check()
+        history.append(score)
+        print(f"epoch {epoch}: check {score:.3f} ({(time.time() - started) / 60:.0f} min)", flush=True)
+        if score > best:
+            best = score
+            if save_to is not None:
+                model.save_pretrained(save_to)
+                tokenizer.save_pretrained(save_to)
+        # give back the memory the test used before the next epoch (large spilled here once)
+        if device == "cuda":
+            torch.cuda.empty_cache()
+    return history
