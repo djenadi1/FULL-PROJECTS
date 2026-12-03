@@ -17,7 +17,8 @@ from spacy.lang.en.stop_words import STOP_WORDS
 
 import textstyle
 
-MODELS = Path(__file__).parent / "models"
+MODELS = Path(__file__).parent / "models" / "semcheck"            # made by notebooks 00 and 01
+DEBERTA = Path(__file__).parent / "models" / "deberta_small"      # made by notebooks/02_deberta.ipynb
 
 
 @st.cache_resource
@@ -34,6 +35,16 @@ def load_models():
     return nlp, spaces, kept_words, vocabulary, transformer, scorer
 
 
+@st.cache_resource
+def load_deberta():
+    """Load DeBERTa and the paragraph scorer that uses it (made by 02_deberta.ipynb) once."""
+    from transformers import AutoModelForSequenceClassification, AutoTokenizer
+    tokenizer = AutoTokenizer.from_pretrained(DEBERTA)
+    model = AutoModelForSequenceClassification.from_pretrained(DEBERTA, dtype=torch.float32)
+    scorer = joblib.load(DEBERTA / "paragraph_scorer.joblib")
+    return tokenizer, model, scorer
+
+
 st.title("semcheck: authorship consistency checker")
 st.write("Was this typed text written by one person? semcheck compares every paragraph with the rest of the "
          "text, looking only at how it is written (grammar words, punctuation, sentence building), never at what "
@@ -46,6 +57,9 @@ kind_name = st.selectbox("Kind of writing", list(KINDS))
 level = st.radio("Sensitivity", ["strict", "medium", "sensitive"], index=1, horizontal=True,
                  help="How many texts by one writer may be flagged by mistake: strict 2%, medium 5%, sensitive 10% "
                       "(set on validation writers of the chosen kind).")
+use_deberta = False
+if (DEBERTA / "model.safetensors").exists():      # the weights are not on GitHub, only on the training PC
+    use_deberta = st.checkbox("Also use DeBERTa (slower, it reads the real words: spellings, favourite phrases)")
 text = st.text_area("Paste the text here (paragraphs separated by an empty line), at least 4 paragraphs", height=300)
 
 if text.strip():
@@ -79,6 +93,12 @@ if text.strip():
     style = scorer["style_scaler"].transform(np.array(style))
 
     features = textstyle.paragraph_features(vectors, phrasing, grammar, style)
+    if use_deberta:
+        # DeBERTa: the average chance that a paragraph is by another writer than each of the others
+        tokenizer, deberta, scorer = load_deberta()
+        with st.spinner("DeBERTa is reading every pair of paragraphs..."):
+            change = textstyle.deberta_odd_one_out(deberta, tokenizer, paragraphs)
+        features = textstyle.add_deberta(features, change)
     scores = scorer["model"].predict_proba(features)[:, 1]
     threshold = scorer["thresholds"][KINDS[kind_name]][level]
 
@@ -88,6 +108,8 @@ if text.strip():
                           "starts with": [p[:60] + "..." for p in paragraphs]})
     for i, name in enumerate(textstyle.PARAGRAPH_FEATURE_NAMES):
         table[name] = features[:, 4 + i].round(3)       # each comparison minus the text's average
+    if use_deberta:
+        table["deberta (chance of another writer)"] = change.round(2)
     table = table.sort_values("score", ascending=False)
     first = table.iloc[0]
 

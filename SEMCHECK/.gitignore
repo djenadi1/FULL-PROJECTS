@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 my_texts/
+# DeBERTa weights are too big for GitHub (the small combiner file next to them is kept)
+models/deberta_*/*
+!models/deberta_*/paragraph_scorer.joblib
+# run logs
+logs/

@@ -196,3 +196,47 @@ def paragraph_features(transformer, phrasing, grammar, style):
 
 
 PARAGRAPH_FEATURE_NAMES = ["transformer", "phrasing", "grammar", "style numbers"]
+
+
+# ---------------------------------------------------------------- DeBERTa
+
+DEBERTA_MAX_TOKENS = 256      # longest pair of paragraphs DeBERTa reads
+
+
+@torch.no_grad()
+def deberta_change(model, tokenizer, first, second, device="cpu", batch_size=32):
+    """For every pair (first[i], second[i]): the chance that DeBERTa says they are by two
+    different writers. DeBERTa reads both paragraphs together, real words included."""
+    model.eval()
+    chances = []
+    for start in range(0, len(first), batch_size):
+        batch = tokenizer(first[start:start + batch_size], second[start:start + batch_size],
+                          truncation=True, max_length=DEBERTA_MAX_TOKENS, padding=True, return_tensors="pt").to(device)
+        logits = model(**batch).logits.float()
+        chances.append(torch.softmax(logits, dim=1)[:, 1].cpu())
+    return torch.cat(chances).numpy()
+
+
+def deberta_odd_one_out(model, tokenizer, paragraphs, device="cpu"):
+    """For every paragraph of a text: the average chance that it is by another writer than each
+    of the other paragraphs. High = this paragraph doesn't fit the rest."""
+    first, second = [], []
+    for i in range(len(paragraphs)):
+        for j in range(i + 1, len(paragraphs)):
+            first.append(paragraphs[i])
+            second.append(paragraphs[j])
+    chances = deberta_change(model, tokenizer, first, second, device)
+
+    table = np.zeros((len(paragraphs), len(paragraphs)))
+    k = 0
+    for i in range(len(paragraphs)):
+        for j in range(i + 1, len(paragraphs)):
+            table[i, j] = chances[k]
+            table[j, i] = chances[k]
+            k += 1
+    return table.sum(axis=1) / (len(paragraphs) - 1)
+
+
+def add_deberta(features, change):
+    """The paragraph features plus DeBERTa's odd-one-out chance, and the same minus the text average."""
+    return np.column_stack([features, change, change - change.mean()])

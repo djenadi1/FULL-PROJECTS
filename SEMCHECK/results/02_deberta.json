@@ -1,0 +1,100 @@
+{
+ "hidden paragraph": {
+  "blogs": {
+   "auroc": 0.987,
+   "top": 0.952,
+   "strict": {
+    "clean flagged": 0.016,
+    "caught": 0.63
+   },
+   "medium": {
+    "clean flagged": 0.042,
+    "caught": 0.75
+   },
+   "sensitive": {
+    "clean flagged": 0.064,
+    "caught": 0.824
+   }
+  },
+  "books": {
+   "auroc": 0.987,
+   "top": 0.918,
+   "strict": {
+    "clean flagged": 0.0,
+    "caught": 0.498
+   },
+   "medium": {
+    "clean flagged": 0.044,
+    "caught": 0.774
+   },
+   "sensitive": {
+    "clean flagged": 0.13,
+    "caught": 0.876
+   }
+  },
+  "news": {
+   "auroc": 0.988,
+   "top": 0.94,
+   "strict": {
+    "clean flagged": 0.006,
+    "caught": 0.65
+   },
+   "medium": {
+    "clean flagged": 0.044,
+    "caught": 0.766
+   },
+   "sensitive": {
+    "clean flagged": 0.1,
+    "caught": 0.832
+   }
+  }
+ },
+ "same topic": {
+  "blogs": {
+   "auroc": 0.895,
+   "top": 0.734,
+   "old auroc": 0.845,
+   "old top": 0.58,
+   "deberta alone auroc": 0.816,
+   "deberta alone top": 0.73
+  },
+  "books": {
+   "auroc": 0.905,
+   "top": 0.684,
+   "old auroc": 0.849,
+   "old top": 0.566,
+   "deberta alone auroc": 0.83,
+   "deberta alone top": 0.644
+  },
+  "news": {
+   "auroc": 0.77,
+   "top": 0.52,
+   "old auroc": 0.589,
+   "old top": 0.238,
+   "deberta alone auroc": 0.78,
+   "deberta alone top": 0.618
+  }
+ },
+ "PAN 2024": {
+  "easy": 0.814,
+  "medium": 0.832,
+  "hard": 0.721
+ },
+ "PAN 2024 together": {
+  "easy": {
+   "old model": 0.729,
+   "deberta alone": 0.814,
+   "together": 0.835
+  },
+  "medium": {
+   "old model": 0.789,
+   "deberta alone": 0.832,
+   "together": 0.837
+  },
+  "hard": {
+   "old model": 0.622,
+   "deberta alone": 0.721,
+   "together": 0.722
+  }
+ }
+}

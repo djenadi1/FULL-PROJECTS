@@ -1,0 +1,53 @@
+{
+ "leaks": {
+  "old random pairs (notebook 02)": [
+   0.673,
+   0.678
+  ],
+  "topic-matched pairs": [
+   0.496,
+   0.521
+  ],
+  "PAN medium + hard, matched": [
+   0.497,
+   0.572
+  ]
+ },
+ "baseline": {
+  "validation writers": {
+   "topic only": 0.496,
+   "your model": 0.649,
+   "DeBERTa-small alone": 0.747,
+   "together": 0.746,
+   "pairs": 4000
+  },
+  "blogs": {
+   "topic only": 0.468,
+   "your model": 0.679,
+   "DeBERTa-small alone": 0.764,
+   "together": 0.761,
+   "pairs": 3029
+  },
+  "books": {
+   "topic only": 0.641,
+   "your model": 0.661,
+   "DeBERTa-small alone": 0.761,
+   "together": 0.754,
+   "pairs": 627
+  },
+  "news": {
+   "topic only": 0.538,
+   "your model": 0.532,
+   "DeBERTa-small alone": 0.663,
+   "together": 0.648,
+   "pairs": 344
+  },
+  "PAN medium + hard check": {
+   "topic only": 0.497,
+   "your model": 0.748,
+   "DeBERTa-small alone": 0.839,
+   "together": 0.839,
+   "pairs": 2950
+  }
+ }
+}
