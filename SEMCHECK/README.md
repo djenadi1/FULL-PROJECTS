@@ -6,7 +6,7 @@ It looks at *how* a paragraph is written (grammar words, punctuation, sentence b
 habits), not at *what* it is about. A paragraph turns orange or red only when its score crosses a
 line set on texts by one writer.
 
-**Live app:** [semcheck-djenadi.streamlit.app](https://semcheck-djenadi.streamlit.app/) (paste a text with at least 4 paragraphs)
+**Live app:** [ab1231-semcheck.hf.space](https://ab1231-semcheck.hf.space/) (paste a text with at least 4 paragraphs)
 
 > [!IMPORTANT]
 > **semcheck is not a tool to criminalise or suspect anyone.** It only measures how consistent the
