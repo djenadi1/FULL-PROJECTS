@@ -188,3 +188,7 @@ Cars partly hidden behind other cars weren't worse than the others, so hiding is
 - **Segmentation over boxes.** The lowest pixel of a mask sits on the road, while the bottom of a box can be a bumper or a mirror, and a mask still works when a truck hides half the car.
 - **Camera settings as an input.** A single number can't turn pixels into metres for an angled camera, because a pixel far up the image covers much more road than one near the bottom.
 - **The generator stays private.** The dataset is public under CC BY-NC 4.0, and commercial use needs my permission first. The generator code isn't in this repo.
+
+## Credits
+
+Written by Mohammed Djenadi. The Unreal Engine 5 data generator was written with AI help (Claude): I planned it, guided the work and debugged it. The YOLO training, the speed model and the evaluation are my own code.

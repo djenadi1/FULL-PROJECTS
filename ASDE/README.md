@@ -168,6 +168,10 @@ The mapping and search idea comes from [MonoNav](https://arxiv.org/abs/2311.1410
 - **No real alpine test set.** Going to mountain sites with the right equipment costs more than I can cover as one person without funding, so I use public real data instead. This means the results won't prove anything about real alpine photos.
 - **The generator stays private.** The dataset is public under MIT, with the swisstopo and Copernicus credits kept, but the generator code isn't in this repo, and neither is the drone flight code.
 
+## Credits
+
+Written by Mohammed Djenadi. The Unreal Engine 5 data generator was written with AI help (Claude): I planned it, guided the work and debugged it. The depth model, training, evaluation and drone flight are my own code.
+
 ## Earlier results with the first model
 
 Everything in this section is the first model, not v5. I kept it because it shows how I got to v5, and because v5 hasn't been run on all of these tests yet.
